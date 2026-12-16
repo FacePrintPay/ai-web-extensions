@@ -1,17 +1,23 @@
 {
-  "project": "ai-web-extensions",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "ai-web-extensions",
+  "repo": "FacePrintPay/ai-web-extensions",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": true,
+  "upstream_repo": "adamlui/ai-web-extensions",
+  "original_developer": "adamlui",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=ai-web-extensions&repo=FacePrintPay/ai-web-extensions",
+  "system_graph_webview": "https://github.io?node=ai-web-extensions&repo=FacePrintPay/ai-web-extensions",
+  "stack": {
+    "Python": 29,
+    "HTML": 13,
+    "CSS": 14,
+    "JS": 166,
+    "SQL": 1,
+    "Shell": 3
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }
