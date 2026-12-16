@@ -4,3 +4,6 @@ node_modules/
 .env.tokens
 *.secret
 .vercel
+*.bak
+*.log
+__pycache__/
